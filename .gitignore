@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Environment
+.env
+
+# Data
+data/embeddings/
+data/memory/*.db
+data/documents/*.pdf
+data/documents/*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images - Track the directory structure and existing images
+# Add your screenshots here: document-upload.png, chat-interface.png, etc.
+# See images/README.md for required screenshots
+!images/
+!images/*.png
+!images/README.md
